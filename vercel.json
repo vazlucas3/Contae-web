@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/backend/:path*", "destination": "https://contae-api-09w4.onrender.com/:path*" },
+    { "source": "/api/:path*", "destination": "https://contae-api-09w4.onrender.com/api/:path*" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
