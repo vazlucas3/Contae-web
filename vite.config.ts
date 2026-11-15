@@ -20,7 +20,7 @@ export default defineConfig(({ mode }) => {
           target: alvoApi,
           changeOrigin: true,
           secure: true,
-          rewrite: (caminho) => caminho.replace(/^\/backend/, ''),
+          rewrite: (caminho) => caminho.replace(/^\/backend/, '/api'),
           configure: (proxy) => {
             proxy.on('proxyReq', (proxyReq) => {
               proxyReq.removeHeader('origin')
